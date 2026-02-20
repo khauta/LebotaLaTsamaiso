@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6467f2;
+  --color-background-light: #f4f7fe;
+  --color-background-dark: #101122;
+  --color-muted: #96a2b4;
+  --font-display: "Inter", sans-serif;
+}
+
+@layer components {
+  .badge-solid-green { @apply bg-emerald-500 text-white px-2 py-0.5 rounded text-[10px] font-bold uppercase; }
+  .badge-solid-red { @apply bg-rose-500 text-white px-2 py-0.5 rounded text-[10px] font-bold uppercase; }
+  .badge-solid-amber { @apply bg-amber-500 text-white px-2 py-0.5 rounded text-[10px] font-bold uppercase; }
+  .materialTableHeader { @apply flex items-center justify-between p-4 bg-white rounded-t-lg border-b border-primary/10; }
+}
+
+::-webkit-scrollbar { height: 4px; width: 4px; }
+::-webkit-scrollbar-thumb { @apply bg-primary/20 rounded-full; }
+
+body {
+  min-height: max(884px, 100dvh);
+  @apply bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100;
+}
